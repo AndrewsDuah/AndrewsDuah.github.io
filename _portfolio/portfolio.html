@@ -37,7 +37,7 @@
         <p>{{ page.description | escape }}</p>
         {% endif %}
       </header>
-      <div class="page-content {% if page.url == '/research/' or page.url == '/cv/' %}prose{% endif %}">{{ content }}</div>
+      <div class="page-content {% if page.url == '/cv/' %}prose{% endif %}">{{ content }}</div>
     </main>
     {% endif %}
     <footer class="site-footer">
