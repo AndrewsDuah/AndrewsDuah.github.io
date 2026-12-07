@@ -10,7 +10,14 @@ description: Machine learning, computational physics, and hands-on electronics.
     <article class="project-card">
       <div class="project-media{% if project.image_url %} project-diagram{% endif %}">
         {% assign local_image = '/assets/portfolio/' | append: project.image | append: '.webp' | relative_url %}
-        <img src="{{ project.image_url | default: local_image | escape }}" alt="{{ project.alt | escape }}" width="617" height="411" loading="lazy">
+        {% capture thumbnail %}
+          <img src="{{ project.image_url | default: local_image | escape }}" alt="{{ project.alt | escape }}" width="617" height="411" loading="lazy">
+        {% endcapture %}
+        {% if project.link_thumbnail %}
+          <a class="project-thumbnail-link" href="{{ project.url | escape }}" aria-label="View {{ project.title | escape }} on GitHub">{{ thumbnail }}</a>
+        {% else %}
+          {{ thumbnail }}
+        {% endif %}
       </div>
       <div class="project-body">
         <p class="tag">{{ project.category }}</p>

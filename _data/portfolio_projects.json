@@ -16,7 +16,9 @@
     "alt": "Double pendulum with labeled angles, lengths, masses, and gravity",
     "description": "I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results.",
     "image_url": "https://rotations.berkeley.edu/wp-content/uploads/2017/10/double-pendulum.png",
-    "image_credit": "Rotations · University of California, Berkeley"
+    "image_credit": "Rotations · University of California, Berkeley",
+    "url": "https://github.com/AndrewsDuah/Computational-Physics-Projects-/tree/main/Double_Pendulum",
+    "link_thumbnail": true
   },
   {
     "title": "Dual-Mode Arduino Smart Car",
