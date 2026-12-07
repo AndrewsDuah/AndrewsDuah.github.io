@@ -1,10 +1,15 @@
 ---
-layout: page
+layout: portfolio
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 4
 ---
+
+<div class="actions cv-actions">
+  <a class="button button-primary" href="{{ '/assets/pdf/Andrews_Agyemang_Duah_CV.pdf' | relative_url }}">View CV (PDF)</a>
+  <a class="button button-secondary" href="{{ '/assets/pdf/Andrews_Agyemang_Duah_CV.pdf' | relative_url }}" download>Download CV</a>
+</div>
 
 ## Education
 
@@ -17,7 +22,7 @@ Coursework includes electricity and magnetism, quantum mechanics, electronics, a
 - **CMS Research Intern, Fermilab** · May–July 2026. Analyzed CMS Run 3 muon detector data in a search for long-lived particles.
 - **Research Assistant, Gettysburg College XSIG** · May–July 2025. Measured proton energy loss through thin films and benchmarked the measurements against SRIM simulations.
 
-[Research details and conference presentations]({{ '/research/' | relative_url }})
+[Research details]({{ '/research/' | relative_url }}) · [Conference presentations]({{ '/presentations/' | relative_url }})
 
 ## Teaching experience
 

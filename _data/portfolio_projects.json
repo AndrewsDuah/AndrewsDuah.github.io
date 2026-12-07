@@ -1,0 +1,46 @@
+[
+  {
+    "title": "SUSY Signal Classification",
+    "category": "Machine learning",
+    "tools": "Python · scikit-learn · XGBoost · PyTorch",
+    "image": "collision",
+    "alt": "Luminous tracks on a particle event display",
+    "description": "I benchmarked classical machine learning models and a PyTorch neural network on 50,000 simulated LHC events to distinguish supersymmetric signals from Standard Model background. The stacking classifier achieved **0.8732 ROC-AUC**, and tuned XGBoost reached **80.0% accuracy**. Missing transverse momentum and the leading lepton's transverse momentum ranked among the most informative features.",
+    "url": "https://github.com/AndrewsDuah/SUSY-Classification-"
+  },
+  {
+    "title": "Double Pendulum Simulation",
+    "category": "Simulation",
+    "tools": "Python · Matplotlib · Runge–Kutta",
+    "image": "pendulum",
+    "alt": "Two linked pendulum arms with light trails",
+    "description": "I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results."
+  },
+  {
+    "title": "Dual-Mode Arduino Smart Car",
+    "category": "Robotics",
+    "tools": "Arduino · C++ · Bluetooth",
+    "image": "smart-car",
+    "alt": "Wheeled robot with an ultrasonic sensor",
+    "description": "I built a car with autonomous obstacle avoidance and Bluetooth control. An ultrasonic sensor detects nearby obstacles, an L298N driver controls the motors, and an HM-10 module accepts manual commands from the Dabble app.",
+    "url": "https://github.com/AndrewsDuah/Car-Project"
+  },
+  {
+    "title": "Quantum Calculator",
+    "category": "Scientific software",
+    "tools": "Python · Tkinter · SciPy",
+    "image": "calculator",
+    "alt": "Computer display with a calculator and waveform",
+    "description": "I built a Python and Tkinter app for calculating atomic transitions, nuclear decay and binding energy, de Broglie wavelengths, and thermodynamic quantities. The interface validates inputs and gives users feedback when a value is invalid.",
+    "url": "https://github.com/AndrewsDuah/Quantum-Calculator"
+  },
+  {
+    "title": "Arduino Code Generator",
+    "category": "Developer tools",
+    "tools": "Java · Arduino",
+    "image": "arduino",
+    "alt": "Microcontroller board and jumper wires",
+    "description": "I built a Java application that generates Arduino sketches from hardware selections and pin assignments. It checks for pin conflicts and outputs the required libraries, declarations, setup, and loop code.",
+    "url": "https://github.com/AndrewsDuah/Arduino-Code-Generator-"
+  }
+]
