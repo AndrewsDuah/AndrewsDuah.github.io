@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --paper: #f5f5f7;
+  --paper: #ffffff;
   --surface: #ffffff;
   --ink: #1d1d1f;
   --muted: #475569;
@@ -219,8 +219,44 @@ nav a[aria-current="location"],
   max-width: 43rem;
   margin-top: 0.9rem;
   color: var(--muted);
-  font-size: 1.12rem;
+  position: relative;
+  font-size: clamp(1.2rem, 2vw, 1.35rem);
+  transition: color 180ms ease;
 }
+
+.profile-intro:hover {
+  color: var(--ink);
+}
+
+.profile-intro.is-typing > :first-child {
+  opacity: 0;
+}
+
+.profile-intro .typed-intro {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.work-grid .work-card {
+  font-size: 1.18rem;
+  font-weight: 650;
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+.work-grid .work-card:hover {
+  background-color: var(--accent-surface);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-intro,
+  .work-grid .work-card {
+    transition: none;
+  }
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;

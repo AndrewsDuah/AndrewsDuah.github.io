@@ -6,9 +6,8 @@ permalink: /
 
 <section class="profile" aria-labelledby="intro-title">
   <div class="profile-copy">
-    <p class="metadata">Physics · Gettysburg College</p>
     <h1 id="intro-title">Andrews Agyemang-Duah</h1>
-    <p class="profile-intro">I’m a physics undergraduate at Gettysburg College interested in particle physics, detector data, and scientific computing. My research includes a search for long-lived particles with CMS at Fermilab and measurements of proton energy loss through thin films at Gettysburg.</p>
+    <p class="profile-intro"><span>I am a senior physics major at Gettysburg College focused on experimental particle and nuclear physics. My work spans searching for long-lived particles using CMS Run-3 muon detector data at Fermilab and measuring proton energy loss through thin films on Gettysburg's particle accelerator. I am currently applying to physics PhD programs for Fall 2027.</span></p>
     <div class="actions">
       <a class="button button-primary" href="{{ '/research/' | relative_url }}">Research</a>
       <a class="button button-secondary" href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
@@ -31,20 +30,8 @@ permalink: /
     <h2 id="work-title">Selected work</h2>
   </div>
   <div class="work-grid">
-    <article class="work-card">
-      <p class="metadata">Particle physics</p>
-      <h3><a href="{{ '/research/' | relative_url }}">CMS and accelerator research</a></h3>
-      <p>Long-lived particle searches at Fermilab and thin-film measurements at Gettysburg.</p>
-    </article>
-    <article class="work-card">
-      <p class="metadata">Scientific computing</p>
-      <h3><a href="{{ '/projects/' | relative_url }}">Projects</a></h3>
-      <p>Machine learning for collision data, a double-pendulum simulation, and electronics.</p>
-    </article>
-    <article class="work-card">
-      <p class="metadata">Conferences</p>
-      <h3><a href="{{ '/presentations/' | relative_url }}">Talks and posters</a></h3>
-      <p>Conference presentations, research materials, and poster awards.</p>
-    </article>
+    <a class="work-card" href="{{ '/research/' | relative_url }}">Research</a>
+    <a class="work-card" href="{{ '/projects/' | relative_url }}">Projects</a>
+    <a class="work-card" href="{{ '/presentations/' | relative_url }}">Presentations</a>
   </div>
 </section>
