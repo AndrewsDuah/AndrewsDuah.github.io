@@ -15,6 +15,9 @@ permalink: /
     </div>
   </div>
   {% assign profile_photo = site.static_files | where: "path", "/assets/portfolio/andrews-fermilab.jpg" | first %}
+  {% unless profile_photo %}
+    {% assign profile_photo = site.static_files | where: "path", "/assets/portfolio/andrews-fermilab.jpeg" | first %}
+  {% endunless %}
   {% if profile_photo %}
     <figure class="profile-photo">
       <img src="{{ profile_photo.path | relative_url }}" alt="Andrews Agyemang-Duah presenting his CMS research at Fermilab" width="768" height="1024">
