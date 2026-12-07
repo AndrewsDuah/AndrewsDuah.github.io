@@ -1,65 +1,36 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Selected work in machine learning, computational physics, and electronics.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## SUSY Signal Classification
 
-{% else %}
+I benchmarked classical machine learning models and a PyTorch neural network on 50,000 simulated LHC events to distinguish supersymmetric signals from Standard Model background. The stacking classifier achieved **0.8732 ROC-AUC**, and tuned XGBoost reached **80.0% accuracy**. Missing transverse momentum and the leading lepton's transverse momentum ranked among the most informative features.
 
-<!-- Display projects without categories -->
+[Explore the models, results, and feature analysis on GitHub](https://github.com/AndrewsDuah/SUSY-Classification-)
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+## Double Pendulum Simulation
 
-  <!-- Generate cards for each project -->
+I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results.
 
-{% if page.horizontal %}
+## Dual-Mode Arduino Smart Car
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+I built a car with autonomous obstacle avoidance and Bluetooth control. An ultrasonic sensor detects nearby obstacles, an L298N driver controls the motors, and an HM-10 module accepts manual commands from the Dabble app.
+
+[Explore the Arduino smart car on GitHub](https://github.com/AndrewsDuah/Car-Project)
+
+## Quantum Calculator
+
+I built a Python and Tkinter app for calculating atomic transitions, nuclear decay and binding energy, de Broglie wavelengths, and thermodynamic quantities. The interface validates inputs and gives users feedback when a value is invalid.
+
+[Explore the Quantum Calculator on GitHub](https://github.com/AndrewsDuah/Quantum-Calculator)
+
+## Arduino Code Generator
+
+I built a Java application that generates Arduino sketches from hardware selections and pin assignments. It checks for pin conflicts and outputs the required libraries, declarations, setup, and loop code.
+
+[Explore the Arduino Code Generator on GitHub](https://github.com/AndrewsDuah/Arduino-Code-Generator-)
