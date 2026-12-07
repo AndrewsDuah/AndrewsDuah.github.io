@@ -13,8 +13,10 @@
     "category": "Simulation",
     "tools": "Python · Matplotlib · Runge–Kutta",
     "image": "pendulum",
-    "alt": "Two linked pendulum arms with light trails",
-    "description": "I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results."
+    "alt": "Double pendulum with labeled angles, lengths, masses, and gravity",
+    "description": "I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results.",
+    "image_url": "https://rotations.berkeley.edu/wp-content/uploads/2017/10/double-pendulum.png",
+    "image_credit": "Rotations · University of California, Berkeley"
   },
   {
     "title": "Dual-Mode Arduino Smart Car",
@@ -33,14 +35,5 @@
     "alt": "Computer display with a calculator and waveform",
     "description": "I built a Python and Tkinter app for calculating atomic transitions, nuclear decay and binding energy, de Broglie wavelengths, and thermodynamic quantities. The interface validates inputs and gives users feedback when a value is invalid.",
     "url": "https://github.com/AndrewsDuah/Quantum-Calculator"
-  },
-  {
-    "title": "Arduino Code Generator",
-    "category": "Developer tools",
-    "tools": "Java · Arduino",
-    "image": "arduino",
-    "alt": "Microcontroller board and jumper wires",
-    "description": "I built a Java application that generates Arduino sketches from hardware selections and pin assignments. It checks for pin conflicts and outputs the required libraries, declarations, setup, and loop code.",
-    "url": "https://github.com/AndrewsDuah/Arduino-Code-Generator-"
   }
 ]
