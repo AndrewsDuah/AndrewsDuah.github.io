@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: Contact
+eyebrow: Get in touch
 permalink: /contact/
-description: Get in touch by email or find me on LinkedIn and GitHub.
+description: I’m applying to physics PhD programs for Fall 2027 and always happy to talk research. Email is the best way to reach me.
 ---
 
 <div class="contact-grid">

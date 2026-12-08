@@ -3,10 +3,14 @@
     "title": "SUSY Signal Classification",
     "category": "Machine learning",
     "tools": "Python · scikit-learn · XGBoost · PyTorch",
-    "image": "collision",
-    "alt": "Luminous tracks on a particle event display",
-    "description": "I benchmarked classical machine learning models and a PyTorch neural network on 50,000 simulated LHC events to distinguish supersymmetric signals from Standard Model background. The stacking classifier achieved **0.8732 ROC-AUC**, and tuned XGBoost reached **80.0% accuracy**. Missing transverse momentum and the leading lepton's transverse momentum ranked among the most informative features.",
-    "url": "https://github.com/AndrewsDuah/SUSY-Classification-"
+    "alt": "Standard Model particles (left) and their supersymmetric partners in the MSSM (right)",
+    "description": "Built a binary classifier that separates **supersymmetric (SUSY) signal** from Standard Model background on 50,000 stratified simulated LHC collision events. I benchmarked a stacking classifier (logistic regression, XGBoost, random forest) against a custom PyTorch feedforward network, reaching up to **0.8732 ROC-AUC** and **80.0% accuracy**. Hyperparameter tuning, confusion matrices, and precision/recall guided model selection, and XGBoost and random-forest feature importances linked the top kinematic variables back to SUSY decay physics.",
+    "url": "https://github.com/AndrewsDuah/SUSY-Classification-",
+    "image_path": "/assets/portfolio/susy-mssm.jpg",
+    "width": 502,
+    "height": 398,
+    "featured": true,
+    "metrics": ["0.8732 ROC-AUC", "80.0% accuracy", "50K simulated events"]
   },
   {
     "title": "Double Pendulum Simulation",
@@ -14,20 +18,22 @@
     "tools": "Python · Matplotlib · Runge–Kutta",
     "image": "pendulum",
     "alt": "Double pendulum with labeled angles, lengths, masses, and gravity",
-    "description": "I derived the coupled equations of motion and implemented a fourth-order Runge–Kutta solver in Python. I compared trajectories and checked energy conservation over 100-second simulations to see how numerical error and sensitivity to initial conditions shaped the results.",
+    "description": "Derived the coupled Euler–Lagrange equations for a double pendulum and integrated them with a fourth-order Runge–Kutta (RK4) solver. I analyzed trajectories and energy conservation over 100-second runs to characterize chaotic behavior and numerical accuracy.",
     "image_url": "https://rotations.berkeley.edu/wp-content/uploads/2017/10/double-pendulum.png",
     "image_credit": "Rotations · University of California, Berkeley",
     "url": "https://github.com/AndrewsDuah/Computational-Physics-Projects-/tree/main/Double_Pendulum",
-    "link_thumbnail": true
+    "link_thumbnail": true,
+    "metrics": ["RK4 integrator", "100 s runs"]
   },
   {
     "title": "Dual-Mode Arduino Smart Car",
     "category": "Robotics",
-    "tools": "Arduino · C++ · Bluetooth",
+    "tools": "Arduino · C++ · Sensors · Bluetooth",
     "image": "smart-car",
     "alt": "Wheeled robot with an ultrasonic sensor",
-    "description": "I built a car with autonomous obstacle avoidance and Bluetooth control. An ultrasonic sensor detects nearby obstacles, an L298N driver controls the motors, and an HM-10 module accepts manual commands from the Dabble app.",
-    "url": "https://github.com/AndrewsDuah/Car-Project"
+    "description": "An Arduino car with autonomous obstacle avoidance and Bluetooth manual control. Ultrasonic sensing reached **95% detection accuracy**; an L298N motor driver and HM-10 Bluetooth module enable real-time control from the Dabble app with seamless mode switching.",
+    "url": "https://github.com/AndrewsDuah/Car-Project",
+    "metrics": ["95% detection accuracy"]
   },
   {
     "title": "Quantum Calculator",
@@ -35,7 +41,8 @@
     "tools": "Python · Tkinter · SciPy",
     "image": "calculator",
     "alt": "Computer display with a calculator and waveform",
-    "description": "I built a Python and Tkinter app for calculating atomic transitions, nuclear decay and binding energy, de Broglie wavelengths, and thermodynamic quantities. The interface validates inputs and gives users feedback when a value is invalid.",
-    "url": "https://github.com/AndrewsDuah/Quantum-Calculator"
+    "description": "A Python/Tkinter physics calculator with modules for atomic transitions, nuclear physics, de Broglie wavelengths, and thermodynamics. Validated through **50+ test cases** with zero calculation errors, with built-in error handling for invalid inputs.",
+    "url": "https://github.com/AndrewsDuah/Quantum-Calculator",
+    "metrics": ["50+ test cases"]
   }
 ]

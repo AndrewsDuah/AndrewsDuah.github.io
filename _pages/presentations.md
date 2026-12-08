@@ -1,6 +1,7 @@
 ---
 layout: portfolio
 title: Presentations
+eyebrow: Talks & posters
 permalink: /presentations/
 description: Conference talks and posters on the CMS long-lived particle search and proton energy loss through thin films.
 ---
