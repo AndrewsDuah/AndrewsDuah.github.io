@@ -18,9 +18,13 @@
     />
     <script src="{{ '/assets/portfolio/portfolio.js' | relative_url }}"></script>
     <link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}" />
+    {% for script in page.scripts %}
+    <script src="{{ script | relative_url }}" defer></script>
+    {% endfor %}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <header class="site-header">
       <div class="shell header-inner">
         <a class="wordmark" href="{{ '/' | relative_url }}">
@@ -28,9 +32,9 @@
           <span>Andrews Agyemang-Duah</span>
         </a>
         <nav aria-label="Main navigation">
-          {% assign nav_paths = '/|/research/|/projects/|/presentations/|/cv/|/contact/' | split: '|' %} {% assign nav_labels =
-          'About|Research|Projects|Presentations|CV|Contact' | split: '|' %} {% assign section = page.url | split: '/' | slice: 1 | first %} {% for
-          path in nav_paths %}
+          {% assign nav_paths = '/|/research/|/projects/|/presentations/|/cv/|/play/|/contact/' | split: '|' %} {% assign nav_labels =
+          'About|Research|Projects|Presentations|CV|Play|Contact' | split: '|' %} {% assign section = page.url | split: '/' | slice: 1 | first %} {%
+          for path in nav_paths %}
           <a
             href="{{ path | relative_url }}"
             aria-current="{% if page.url == path %}page{% elsif path == '/research/' and section == 'research' %}location{% else %}false{% endif %}"
@@ -88,5 +92,10 @@
         <span class="footer-copy">© {{ site.time | date: '%Y' }} {{ full_name }}</span>
       </div>
     </footer>
+    <a class="back-to-top" href="#main" aria-label="Back to top" hidden>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </a>
   </body>
 </html>

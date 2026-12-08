@@ -77,13 +77,8 @@ description: >-
     </article>
     <article class="interest-card">
       <span class="interest-icon" aria-hidden="true">⌁</span>
-      <h3>Detectors &amp; instrumentation</h3>
-      <p>Muon systems, accelerator-based measurements, thin-film targets, and calibration.</p>
-    </article>
-    <article class="interest-card">
-      <span class="interest-icon" aria-hidden="true">∑</span>
-      <h3>Statistics &amp; background estimation</h3>
-      <p>Data-driven methods such as ABCD, sensitivity projections, and validation against simulation.</p>
+      <h3>Detectors, triggers &amp; FPGAs</h3>
+      <p>Hardware and firmware for the CMS and ATLAS detectors: trigger systems that pick out rare events in real time, and FPGA-based electronics.</p>
     </article>
     <article class="interest-card">
       <span class="interest-icon" aria-hidden="true">⟁</span>
@@ -215,6 +210,17 @@ description: >-
         </div>
       </a>
     </div>
+  </div>
+</section>
+
+<section class="shell home-section" aria-labelledby="game-title">
+  <div class="game-teaser">
+    <div>
+      <p class="eyebrow">Take a break</p>
+      <h2 id="game-title">Can you complete <span class="formula teaser-formula"><i>F</i> = ?</span></h2>
+      <p>Formula Lab is a ten-question game on introductory physics formulas. See how many you get on the first try.</p>
+    </div>
+    <a class="button button-primary" href="{{ '/play/' | relative_url }}">Play Formula Lab <span aria-hidden="true">→</span></a>
   </div>
 </section>
 

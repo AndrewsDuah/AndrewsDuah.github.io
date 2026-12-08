@@ -7,10 +7,11 @@ description: I’m applying to physics PhD programs for Fall 2027 and always hap
 ---
 
 <div class="contact-grid">
-  <a class="work-card" href="mailto:{{ site.data.socials.email }}">
+  <div class="work-card">
     <h2>Email</h2>
-    <span class="card-link">{{ site.data.socials.email }}</span>
-  </a>
+    <a class="card-link" href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+    <button class="pill" type="button" data-copy="{{ site.data.socials.email }}" hidden>Copy email</button>
+  </div>
   <a class="work-card" href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">
     <h2>LinkedIn</h2>
     <span class="card-link">View profile</span>

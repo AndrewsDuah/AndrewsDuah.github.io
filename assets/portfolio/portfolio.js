@@ -141,7 +141,7 @@
       const start = performance.now();
       const duration = 1800;
       function step(now) {
-        const t = Math.min(1, (now - start) / duration);
+        const t = Math.min(1, Math.max(0, now - start) / duration);
         const eased = 1 - Math.pow(1 - t, 3);
         draw(eased, scene, rect.width, rect.height);
         if (t < 1) frame = requestAnimationFrame(step);
@@ -175,6 +175,50 @@
     }
 
     document.querySelectorAll("canvas.tracks").forEach((canvas, index) => eventDisplay(canvas, 20260708 + index * 97 + location.pathname.length));
+
+    // Reading progress bar and back-to-top button.
+    const progress = document.querySelector(".scroll-progress");
+    const backToTop = document.querySelector(".back-to-top");
+    let ticking = false;
+    function updateScroll() {
+      ticking = false;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (progress) progress.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+      if (backToTop) backToTop.hidden = window.scrollY < 600;
+    }
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateScroll);
+        }
+      },
+      { passive: true }
+    );
+    updateScroll();
+    if (backToTop) {
+      backToTop.addEventListener("click", (event) => {
+        event.preventDefault();
+        window.scrollTo({ top: 0, behavior: reducedMotion.matches ? "auto" : "smooth" });
+        document.querySelector(".wordmark")?.focus({ preventScroll: true });
+      });
+    }
+
+    // Copy-to-clipboard buttons (contact page).
+    for (const button of document.querySelectorAll("[data-copy]")) {
+      button.hidden = false;
+      const label = button.textContent;
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(button.dataset.copy);
+          button.textContent = "Copied ✓";
+        } catch {
+          button.textContent = "Press Ctrl+C to copy";
+        }
+        setTimeout(() => (button.textContent = label), 2000);
+      });
+    }
 
     // Reveal content as it scrolls into view.
     if (root.classList.contains("js-reveal")) {
