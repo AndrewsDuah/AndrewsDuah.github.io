@@ -41,7 +41,7 @@ description: Searching for new physics in CMS collision data at Fermilab, and ac
     <div class="research-content">
       <p class="metadata"><time datetime="2025-05">May</time>–<time datetime="2025-07">July 2025</time> · Research Assistant</p>
       <h2 id="thin-films-title"><a href="{{ '/research/proton-energy-loss/' | relative_url }}">Measuring Proton Energy Loss Through Thin Films</a></h2>
-      <p class="research-affiliation">Cross-Disciplinary Science Institute (XSIG), Gettysburg College · Research collaborator: B. Crawford</p>
+      <p class="research-affiliation">Cross-Disciplinary Science Institute (XSIG), Gettysburg College · Research mentor: B. Crawford</p>
       <p class="research-summary">
         Measured how much energy 40–200 keV protons lose passing through nanometer-scale metal films on a Van de Graaff accelerator — an input to
         NIST’s neutron-lifetime study.

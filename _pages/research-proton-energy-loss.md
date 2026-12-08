@@ -53,7 +53,7 @@ description: Accelerator measurements of how 40–200 keV protons lose energy in
     </dl>
     <div class="aside-card">
       <h3>Team</h3>
-      <p>Research collaborator: B. Crawford</p>
+      <p>Research mentor: B. Crawford</p>
       <h3>Tools</h3>
       <ul class="chip-list">
         <li>Van de Graaff accelerator</li>
